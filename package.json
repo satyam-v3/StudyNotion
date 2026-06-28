@@ -1,0 +1,11 @@
+{
+  "name": "study-notion",
+  "private": true,
+  "workspaces": [
+    "web",
+    "api"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspaces --if-present"
+  }
+}
