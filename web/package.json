@@ -1,8 +1,11 @@
 {
   "name": "web",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
+  "description": "Frontend React 19 application for the StudyNotion ed-tech platform.",
   "type": "module",
+  "author": "Satyam Kumar",
+  "license": "MIT",
   "scripts": {
     "dev": "vite",
     "build": "vite build",

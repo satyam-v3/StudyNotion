@@ -1,15 +1,25 @@
 {
   "name": "api",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "dev": "nodemon src/server.js"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "description": "Core Node.js/Express backend API for the StudyNotion ed-tech platform.",
+  "main": "src/server.js",
   "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js"
+  },
+  "keywords": [
+    "edtech",
+    "api",
+    "express",
+    "mongodb",
+    "backend"
+  ],
+  "author": "Your Name <your.email@example.com>",
+  "license": "MIT",
   "devDependencies": {
     "nodemon": "^3.1.14"
   },
@@ -21,6 +31,8 @@
     "express": "^5.2.1",
     "jsonwebtoken": "^9.0.3",
     "mongoose": "^9.7.3",
+    "nodemailer": "^9.0.1",
+    "otp-generator": "^4.0.1",
     "zod": "^4.4.3"
   }
 }
