@@ -33,12 +33,16 @@ const sendVerificationEmail = async (email, otp) => {
 };
 
 // Mongoose Pre-save Hook: Runs right before the document is saved to MongoDB
-otpSchema.pre('save', async function (next) {
+otpSchema.pre('save', async function () {
     // Only send an email when a new document is created
     if (this.isNew) {
-        await sendVerificationEmail(this.email, this.otp);
+        try {
+            await sendVerificationEmail(this.email, this.otp);
+        } catch (error) {
+            console.error("Error occurred while sending OTP email: ", error);
+            throw error;
+        }
     }
-    next();
 });
 
 export const OTP = mongoose.model('OTP', otpSchema);

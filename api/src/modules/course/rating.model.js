@@ -1,5 +1,5 @@
 import mongoose from 'mongoose';
-import { User } from '../user/user.model';
+import { User } from '../user/user.model.js';
 
 const ratingAndReviewSchema = new mongoose.Schema(
     {

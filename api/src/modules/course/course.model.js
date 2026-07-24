@@ -4,7 +4,7 @@ import { Section } from "./section.model.js";
 import { Tag } from "./tag.model.js";
 import { RatingAndReview } from "./rating.model.js";
 
-const courseSchema = new mongoose.Sechema(
+const courseSchema = new mongoose.Schema(
     {
         courseName: {
             type: String,

@@ -1,6 +1,6 @@
 import mongoose from 'mongoose';
-import { User } from '../user/user.model';
-import { Course } from '../course/course.model';
+import { User } from '../user/user.model.js';
+import { Course } from '../course/course.model.js';
 
 const invoiceSchema = new mongoose.Schema(
     {

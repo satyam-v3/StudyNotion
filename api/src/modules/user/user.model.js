@@ -25,11 +25,11 @@ const userSchema = new mongoose.Schema(
             enum: ['Admin', 'Student', 'Instructor'],
             required: true,
         },
-        name: {
-            type: String,
-            required: true,
-            trim: true,
-        },
+        refreshTokens: [
+            {
+                type: String,
+            }
+        ],
         active: {
             type: Boolean,
             default: true,
@@ -55,6 +55,12 @@ const userSchema = new mongoose.Schema(
                 ref: 'CourseProgress',
             },
         ],
+        resetPasswordToken: {
+            type: String,
+        },
+        resetPasswordExpires: {
+            type: Date,
+        },
     },
     {
         timestamps: true,

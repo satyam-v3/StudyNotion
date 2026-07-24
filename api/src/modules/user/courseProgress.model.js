@@ -1,6 +1,6 @@
 import mongoose from 'mongoose';
-import { Course } from '../course/course.model';
-import { SubSection } from '../course/subSection.model';
+import { Course } from '../course/course.model.js';
+import { SubSection } from '../course/subSection.model.js';
 
 const courseProgressSchema = new mongoose.Schema({
     courseId: {
